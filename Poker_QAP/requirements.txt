@@ -1,0 +1,9 @@
+numpy==2.1.3
+scipy==1.15.3
+scikit-learn==1.5.2
+matplotlib==3.9.2
+tensorflow[and-cuda]==2.19.1
+tf-keras==2.19.0
+qiskit==2.1.2
+qiskit-machine-learning==0.9.0
+threadpoolctl==3.5.0
